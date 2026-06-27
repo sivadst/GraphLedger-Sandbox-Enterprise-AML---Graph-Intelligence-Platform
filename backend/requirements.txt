@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+networkx
+pandas
+pydantic
+pytest
+httpx
+pydantic-settings
+scipy
